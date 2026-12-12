@@ -10,6 +10,7 @@ export interface StudentProfile {
   phone: string;
   githubUrl: string;
   linkedinUrl: string;
+  portfolioUrl: string;
   cvPdfUrl: string;
   heroImage: string;
 }
@@ -99,6 +100,7 @@ export const DEFAULT_PROFILE: StudentProfile = {
   phone: '+503 7784-4470',
   githubUrl: 'https://github.com/DvKami',
   linkedinUrl: 'https://linkedin.com/',
+  portfolioUrl: 'https://gerardo-ceron-it-portfolio-jxqb.vercel.app/',
   cvPdfUrl: '/assets/aistudio/Gerardo_Ceron_IT_Support_HelpDesk_canary_90bb78f4.pdf',
   heroImage: '/src/assets/images/hero_security_lab_1797073038597.jpg',
 };

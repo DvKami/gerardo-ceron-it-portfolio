@@ -95,6 +95,19 @@ export function CvModal({ open, profile, onClose }: CvModalProps) {
                   </a>
                 </>
               )}
+              {profile.portfolioUrl && (
+                <>
+                  <span aria-hidden="true">·</span>
+                  <a
+                    href={profile.portfolioUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-600 dark:text-blue-400 hover:underline print:text-zinc-700 print:no-underline"
+                  >
+                    {profile.portfolioUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+                  </a>
+                </>
+              )}
             </p>
             <p className="mt-3 text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed">
               {profile.bio}

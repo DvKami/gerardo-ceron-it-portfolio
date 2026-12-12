@@ -1,19 +1,17 @@
 import { FormEvent, useState } from 'react';
-import { Check, Copy, Download, Github, Mail, Moon, Phone, Settings2, Sun } from 'lucide-react';
+import { Check, Copy, Download, Github, Globe, Mail, Moon, Phone, Sun } from 'lucide-react';
 import { StudentProfile } from '../data/portfolioData';
 
 interface ContactSectionProps {
   profile: StudentProfile;
   isDark: boolean;
   onToggleTheme: () => void;
-  onOpenEditor: () => void;
 }
 
 export function ContactSection({
   profile,
   isDark,
   onToggleTheme,
-  onOpenEditor,
 }: ContactSectionProps) {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -102,6 +100,22 @@ export function ContactSection({
                     >
                       <Github className="w-3.5 h-3.5" />
                       <span>{profile.githubUrl.replace(/^https?:\/\//, '')}</span>
+                    </a>
+                    <span aria-hidden="true">·</span>
+                  </>
+                )}
+                {profile.portfolioUrl && (
+                  <>
+                    <a
+                      href={profile.portfolioUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 font-mono hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors"
+                    >
+                      <Globe className="w-3.5 h-3.5" />
+                      <span>
+                        {profile.portfolioUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+                      </span>
                     </a>
                     <span aria-hidden="true">·</span>
                   </>
@@ -239,15 +253,6 @@ export function ContactSection({
           </p>
 
           <div className="flex flex-wrap items-center gap-3">
-            <button
-              type="button"
-              onClick={onOpenEditor}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-300 transition-colors cursor-pointer"
-            >
-              <Settings2 className="w-3.5 h-3.5" />
-              <span>Edit profile</span>
-            </button>
-
             <button
               type="button"
               onClick={onToggleTheme}

@@ -4,7 +4,6 @@ import { CredentialsSection } from './components/CredentialsSection';
 import { CvModal } from './components/CvModal';
 import { Hero } from './components/Hero';
 import { Navbar } from './components/Navbar';
-import { ProfileEditorModal } from './components/ProfileEditorModal';
 import { ProjectModal } from './components/ProjectModal';
 import { ProjectsSection } from './components/ProjectsSection';
 import { WriteupModal } from './components/WriteupModal';
@@ -12,26 +11,12 @@ import { WriteupsSection } from './components/WriteupsSection';
 import {
   DEFAULT_PROFILE,
   SecurityProject,
-  StudentProfile,
   StudyNote,
 } from './data/portfolioData';
 
-const PROFILE_STORAGE_KEY = 'cyber_portfolio_profile_v4';
 const THEME_STORAGE_KEY = 'cyber_portfolio_theme_v1';
 
 export default function App() {
-  const [profile, setProfile] = useState<StudentProfile>(() => {
-    try {
-      const saved = localStorage.getItem(PROFILE_STORAGE_KEY);
-      if (saved) {
-        return { ...DEFAULT_PROFILE, ...JSON.parse(saved) };
-      }
-    } catch {
-      // Ignore storage errors
-    }
-    return DEFAULT_PROFILE;
-  });
-
   const [isDark, setIsDark] = useState<boolean>(() => {
     try {
       const saved = localStorage.getItem(THEME_STORAGE_KEY);
@@ -45,7 +30,6 @@ export default function App() {
   const [selectedProject, setSelectedProject] = useState<SecurityProject | null>(null);
   const [selectedWriteup, setSelectedWriteup] = useState<StudyNote | null>(null);
   const [cvOpen, setCvOpen] = useState(false);
-  const [editorOpen, setEditorOpen] = useState(false);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -61,24 +45,6 @@ export default function App() {
     }
   }, [isDark]);
 
-  const handleSaveProfile = (updated: StudentProfile) => {
-    setProfile(updated);
-    try {
-      localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(updated));
-    } catch {
-      // Ignore storage errors
-    }
-  };
-
-  const handleResetProfile = () => {
-    setProfile(DEFAULT_PROFILE);
-    try {
-      localStorage.removeItem(PROFILE_STORAGE_KEY);
-    } catch {
-      // Ignore storage errors
-    }
-  };
-
   const scrollToContact = () => {
     const el = document.getElementById('contact');
     if (el) {
@@ -89,20 +55,19 @@ export default function App() {
   return (
     <div className="min-h-screen bg-zinc-50 text-zinc-900 dark:bg-[#090A0D] dark:text-zinc-100">
       <div className={cvOpen ? 'print:hidden' : ''}>
-        <Navbar studentName={profile.name} onContactClick={scrollToContact} />
+        <Navbar studentName={DEFAULT_PROFILE.name} onContactClick={scrollToContact} />
 
         <main>
-          <Hero profile={profile} onOpenCv={() => setCvOpen(true)} />
+          <Hero profile={DEFAULT_PROFILE} onOpenCv={() => setCvOpen(true)} />
           <ProjectsSection onSelectProject={setSelectedProject} />
           <WriteupsSection onSelectWriteup={setSelectedWriteup} />
           <CredentialsSection />
         </main>
 
         <ContactSection
-          profile={profile}
+          profile={DEFAULT_PROFILE}
           isDark={isDark}
           onToggleTheme={() => setIsDark((prev) => !prev)}
-          onOpenEditor={() => setEditorOpen(true)}
         />
       </div>
 
@@ -118,16 +83,8 @@ export default function App() {
 
       <CvModal
         open={cvOpen}
-        profile={profile}
+        profile={DEFAULT_PROFILE}
         onClose={() => setCvOpen(false)}
-      />
-
-      <ProfileEditorModal
-        open={editorOpen}
-        profile={profile}
-        onSave={handleSaveProfile}
-        onReset={handleResetProfile}
-        onClose={() => setEditorOpen(false)}
       />
     </div>
   );
