@@ -16,6 +16,7 @@ export function ContactSection({
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
+  const [sending, setSending] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
@@ -30,14 +31,64 @@ export function ContactSection({
     }
   };
 
-  const handleSubmit = (e: FormEvent) => {
+  const mailtoHref = `mailto:${profile.email}?subject=${encodeURIComponent(
+    `Portfolio Inquiry — ${name || 'Contact'}`
+  )}&body=${encodeURIComponent(`${message}\n\nReply to: ${email}`)}`;
+
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     if (!name.trim() || !email.trim() || !message.trim()) {
       setErrorMsg('Please complete all fields before sending.');
       return;
     }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setErrorMsg('Please enter a valid email address.');
+      return;
+    }
+
     setErrorMsg('');
-    setSubmitted(true);
+    setSending(true);
+
+    try {
+      const response = await fetch(
+        `https://formsubmit.co/ajax/${encodeURIComponent(profile.email)}`,
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            name: name.trim(),
+            email: email.trim(),
+            message: message.trim(),
+            _subject: `Portfolio Inquiry — ${name.trim()}`,
+            _captcha: 'false',
+            _template: 'table',
+          }),
+        }
+      );
+
+      const data = await response.json().catch(() => ({}));
+      const failedFlag = data?.success === false || data?.success === 'false';
+
+      if (!response.ok || failedFlag) {
+        const serverDetail =
+          typeof data?.message === 'string' && data.message.trim()
+            ? data.message
+            : 'Could not deliver the message automatically. Please use the email link below.';
+        setErrorMsg(serverDetail);
+        return;
+      }
+
+      setSubmitted(true);
+    } catch {
+      setErrorMsg(
+        'Network error while sending. You can send directly using the email button below.'
+      );
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -138,25 +189,16 @@ export function ContactSection({
                 <div className="py-6 space-y-4">
                   <div className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
                     <Check className="w-4 h-4" />
-                    <span>Message ready to send</span>
+                    <span>Message sent successfully</span>
                   </div>
                   <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                    Thank you, {name}. You can open your email client directly to deliver your
-                    message to{' '}
+                    Thank you, {name}. Your message has been delivered to{' '}
                     <span className="font-mono text-zinc-900 dark:text-zinc-200">
                       {profile.email}
-                    </span>{' '}
-                    or compose another note.
+                    </span>
+                    . I will get back to you shortly.
                   </p>
                   <div className="flex flex-wrap items-center gap-3 pt-2">
-                    <a
-                      href={`mailto:${profile.email}?subject=${encodeURIComponent(
-                        `Portfolio Inquiry — ${name}`
-                      )}&body=${encodeURIComponent(`${message}\n\nReply to: ${email}`)}`}
-                      className="px-4 py-2 text-xs font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors"
-                    >
-                      Open in Email Client
-                    </a>
                     <button
                       type="button"
                       onClick={() => {
@@ -167,7 +209,7 @@ export function ContactSection({
                       }}
                       className="px-4 py-2 text-xs font-medium text-zinc-700 dark:text-zinc-300 border border-zinc-300 dark:border-zinc-700 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors cursor-pointer"
                     >
-                      Write another message
+                      Send another message
                     </button>
                   </div>
                 </div>
@@ -227,17 +269,26 @@ export function ContactSection({
                   </div>
 
                   {errorMsg && (
-                    <p role="alert" className="text-xs font-medium text-rose-600 dark:text-rose-400">
-                      {errorMsg}
-                    </p>
+                    <div role="alert" className="space-y-2">
+                      <p className="text-xs font-medium text-rose-600 dark:text-rose-400">
+                        {errorMsg}
+                      </p>
+                      <a
+                        href={mailtoHref}
+                        className="inline-block text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+                      >
+                        Open in your email app instead
+                      </a>
+                    </div>
                   )}
 
                   <div className="flex items-center justify-end">
                     <button
                       type="submit"
-                      className="px-5 py-2.5 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                      disabled={sending}
+                      className="px-5 py-2.5 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 disabled:opacity-60 disabled:cursor-not-allowed rounded-lg transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
                     >
-                      Send message
+                      {sending ? 'Sending...' : 'Send message'}
                     </button>
                   </div>
                 </form>
