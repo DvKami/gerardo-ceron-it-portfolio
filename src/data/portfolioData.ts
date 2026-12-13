@@ -90,12 +90,12 @@ export interface CapabilityGroup {
 export const DEFAULT_PROFILE: StudentProfile = {
   name: 'Gerardo Ceron',
   role: 'IT Support Specialist · Cloud & Infrastructure · Help Desk L1/L2',
-  university: 'Remote IT Technician at ezCater · Cisco CCNA Track',
+  university: 'Remote IT Technician (Freelance) · Cisco CCNA Track',
   location: 'Sonsonate, El Salvador',
   availability: 'Bilingual (Spanish Native / English C1) · Remote IT & Security',
   headline:
     'Remote IT support, cloud infrastructure foundations, and defensive security.',
-  bio: 'IT Support Specialist currently working as a remote IT technician at ezCater, focused on incident management and cloud infrastructure support. Hands-on experience resolving tickets across Windows, Active Directory, Microsoft 365, Linux, and networking, backed by 14 certifications (9 Google Cloud, 3 Cisco, 2 Platzi) and 2+ years in high-pressure customer-facing environments.',
+  bio: 'IT Support Specialist currently working as a freelance remote IT technician for a US food-tech company, focused on incident management and cloud infrastructure support. Hands-on experience resolving tickets across Windows, Active Directory, Microsoft 365, Linux, and networking, backed by 14 credentials across Google Cloud, Cisco, and Platzi, plus 2+ years in high-pressure customer-facing environments.',
   email: 'gerardoceron0206@gmail.com',
   phone: '+503 7784-4470',
   githubUrl: 'https://github.com/DvKami',
@@ -108,7 +108,7 @@ export const DEFAULT_PROFILE: StudentProfile = {
 export const HERO_METRICS = [
   {
     value: '14',
-    label: 'Credentials earned in 2026',
+    label: 'Verified credentials',
     detail: '9 Google Cloud · 3 Cisco · 2 Platzi',
   },
   {
@@ -137,19 +137,19 @@ export const PROJECTS: SecurityProject[] = [
     featured: true,
     image: '/src/assets/images/project_siem_monitoring_1797073038749.jpg',
     summary:
-      'Hands-on identity, endpoint, and ticketing lab combining an on-premises Windows Server Active Directory domain with Microsoft 365, Entra ID, Intune, BitLocker, and 20–30 documented practice tickets in ServiceNow and Jira Service Management.',
+      'Hands-on identity, endpoint, and ticketing lab combining an on-premises Windows Server Active Directory domain with Microsoft 365, Entra ID, Intune, BitLocker, and 20–30 documented practice tickets in ServiceNow and Jira.',
     scope:
-      'Virtual domain lab built with Windows Server, Windows 11 client workstations, Microsoft 365 admin center, Intune device policies, ServiceNow, and Jira Service Management.',
+      'Virtual domain lab built with Windows Server, Windows 11 client workstations, Microsoft 365 admin center, Intune device policies, ServiceNow, and Jira.',
     methodology: [
       'Built an Active Directory domain with Windows Server and a Windows 11 client; configured users, groups, password policy, and Group Policy Objects (GPO).',
       'Managed Microsoft 365 and Entra ID users and licenses, supported Outlook and Teams, and enforced device management with Intune and BitLocker.',
-      'Logged, prioritized, resolved, and documented 20 to 30 practice tickets in ServiceNow and Jira Service Management: reproduced faults, recorded tested evidence, and closed with root cause.',
+      'Logged, prioritized, resolved, and documented 20 to 30 practice tickets in ServiceNow and Jira: reproduced faults, recorded tested evidence, and closed with root cause.',
     ],
     findings: [
       'Standardized role-based group memberships and repeatable onboarding procedures reducing manual configuration errors.',
       'Verified BitLocker recovery key escrow, GPO application, and SLA-aligned L2 escalation notes.',
     ],
-    tools: ['Active Directory', 'Group Policy', 'Entra ID & Intune', 'BitLocker', 'ServiceNow', 'Jira Service Management'],
+    tools: ['Active Directory', 'Group Policy', 'Entra ID & Intune', 'BitLocker', 'ServiceNow', 'Jira'],
     codeSnippet: {
       label: 'PowerShell · Audit locked accounts & enforce GPO refresh',
       content: `# Check locked-out domain accounts and inspect recent password changes
@@ -316,7 +316,7 @@ export const STUDY_NOTES: StudyNote[] = [
       },
     ],
     remediation:
-      'Document exact command outputs inside the ServiceNow/Jira Service Management ticket before escalating to L2 Network Operations so engineers never repeat basic checks.',
+      'Document exact command outputs inside the ServiceNow or Jira ticket before escalating to L2 Network Operations so engineers never repeat basic checks.',
   },
   {
     id: 'note-cisco-initial-sec',
@@ -454,9 +454,9 @@ export const CREDENTIALS: CredentialItem[] = [
 
 export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   {
-    id: 'ezcater',
+    id: 'food-tech-it',
     role: 'IT Technician',
-    organization: 'ezCater (Direct Contract)',
+    organization: 'US Food-Tech Company (Freelance)',
     location: 'Remote',
     period: '06/2026 — Present',
     highlights: [
@@ -482,13 +482,13 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     location: 'West Virginia, USA',
     period: '06/2024 — 01/2026',
     highlights: [
-      'Led a team of about 10 at peak service in a high-end hotel kitchen for VIP banquets (executives arriving by helicopter with private security), professional sports teams including the Houston Texans, and state government officials.',
-      'Supported hospitality for the LIV Golf tournament and high-profile events under strict quality and safety protocols; trained and supervised 30 to 40 junior staff in an English-speaking environment.',
+      'Led a team of about 10 at peak service in a high-end hotel kitchen supporting VIP banquets, professional sports teams, and high-profile corporate and government events.',
+      'Supported major resort tournaments and high-profile events under strict quality and safety protocols; trained and supervised 30 to 40 junior staff and coordinated across departments in an English-speaking environment.',
     ],
   },
   {
     id: 'chime-bank',
-    role: 'Customer Service Representative (Fraud Dept.) — Chime Bank',
+    role: 'Customer Service Representative — Chime Bank',
     organization: 'Teleperformance',
     location: 'San Salvador, El Salvador',
     period: '01/2024 — 06/2024',
@@ -519,7 +519,7 @@ export const CAPABILITIES: CapabilityGroup[] = [
     area: 'Incident & Ticket Management',
     description:
       'Disciplined triage, SLA tracking, root-cause documentation, and L2 escalation.',
-    items: ['ServiceNow', 'Jira Service Management', 'Zendesk', 'Triage & SLA Tracking', 'Knowledge Base Articles'],
+    items: ['ServiceNow', 'Jira', 'Zendesk', 'Triage & SLA Tracking', 'Knowledge Base Articles'],
   },
   {
     id: 'cloud-auto',

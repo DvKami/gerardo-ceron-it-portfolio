@@ -11,8 +11,8 @@ export function CredentialsSection() {
               03. Credentials &amp; Certifications
             </h2>
             <p className="mt-2 text-sm sm:text-base text-zinc-600 dark:text-zinc-400">
-              Fourteen verified credentials earned in 2026 across Cisco Networking Academy, Google
-              Cloud Skills Boost, and Platzi, alongside active CCNA preparation.
+              Fourteen verified credentials across Cisco Networking Academy, Google Cloud Skills
+              Boost, and Platzi, alongside active CCNA preparation.
             </p>
 
             <div className="mt-8 divide-y divide-zinc-200 dark:divide-zinc-800 border-t border-b border-zinc-200 dark:border-zinc-800">

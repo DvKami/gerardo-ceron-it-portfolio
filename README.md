@@ -11,7 +11,7 @@ Welcome to my portfolio repository. I am a bilingual (Spanish / English C1) **IT
   - Linux administration (`systemctl`, `journalctl`, permissions, cron jobs) and Google Cloud VPC firewall & Cloud Logging.
   - PowerShell and Bash automation scripts for onboarding and endpoint health checks.
 - **Technical Playbooks:** Step-by-step troubleshooting checklists documented from lab practice.
-- **Credentials & Experience:** 14 credentials earned in 2026 (9 Google Cloud Skills Boost, 3 Cisco Networking Academy, 2 Platzi) plus customer-facing support and operations experience.
+- **Credentials & Experience:** 14 verified credentials (9 Google Cloud Skills Boost, 3 Cisco Networking Academy, 2 Platzi) plus IT and customer-facing support experience.
 
 ## Built With
 - React, TypeScript, Tailwind CSS, Vite
