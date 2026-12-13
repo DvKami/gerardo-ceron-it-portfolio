@@ -1,0 +1,153 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 8983 >>
+stream
+BT /F2 18.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 46.00 750.00 Tm (GERARDO CERON) Tj ET
+BT /F2 10.00 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 735.00 Tm (IT Support Specialist | Cloud & Infrastructure Support | Help Desk L1/L2) Tj ET
+BT /F1 8.80 Tf 0.250 0.280 0.330 rg 1 0 0 1 46.00 722.50 Tm (Sonsonate, El Salvador | +503 7784-4470 | gerardoceron0206@gmail.com) Tj ET
+BT /F1 8.80 Tf 0.100 0.230 0.420 rg 1 0 0 1 46.00 711.00 Tm (GitHub: github.com/DvKami | Portfolio: gerardo-ceron-it-portfolio-iq26.vercel.app) Tj ET
+BT /F2 10.50 Tf 0.100 0.230 0.420 rg 1 0 0 1 46.00 697.00 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.90 w 0.100 0.230 0.420 RG 46.00 693.00 m 566.00 693.00 l S
+BT /F1 9.20 Tf 0.150 0.170 0.210 rg 1 0 0 1 46.00 680.00 Tm (IT Support Specialist currently working as a remote IT technician at ezCater, focused on incident management and cloud) Tj ET
+BT /F1 9.20 Tf 0.150 0.170 0.210 rg 1 0 0 1 46.00 667.50 Tm (infrastructure support. Hands-on experience resolving tickets across Windows, Active Directory, Microsoft 365, Linux,) Tj ET
+BT /F1 9.20 Tf 0.150 0.170 0.210 rg 1 0 0 1 46.00 655.00 Tm (and networking, backed by 14 certifications \(9 Google Cloud, 3 Cisco, 2 Platzi\). Experienced in diagnosing issues) Tj ET
+BT /F1 9.20 Tf 0.150 0.170 0.210 rg 1 0 0 1 46.00 642.50 Tm (remotely, documenting incidents, meeting SLAs, and escalating to L2 with clear technical notes. Bilingual \(Spanish) Tj ET
+BT /F1 9.20 Tf 0.150 0.170 0.210 rg 1 0 0 1 46.00 630.00 Tm (native / English C1\) with 2+ years in customer-facing, high-pressure environments, including fraud support for a US) Tj ET
+BT /F1 9.20 Tf 0.150 0.170 0.210 rg 1 0 0 1 46.00 617.50 Tm (financial services client and technical support for a US broadband provider.) Tj ET
+BT /F2 10.50 Tf 0.100 0.230 0.420 rg 1 0 0 1 46.00 597.00 Tm (TECHNICAL SKILLS) Tj ET
+0.90 w 0.100 0.230 0.420 RG 46.00 593.00 m 566.00 593.00 l S
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 580.00 Tm (-) Tj ET
+BT 1 0 0 1 60.00 580.00 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Incident & Ticket Management: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (ServiceNow, Jira Service Management, Zendesk; triage, prioritization, SLA tracking, L2) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 567.80 Tm (escalation, knowledge base articles) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 555.60 Tm (-) Tj ET
+BT 1 0 0 1 60.00 555.60 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Endpoints & OS: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Windows 10/11 setup and troubleshooting, BitLocker, software deployment, Linux CLI \(users, permissions,) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 543.40 Tm (systemctl, cron, logs\), remote support \(TeamViewer, AnyDesk\)) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 531.20 Tm (-) Tj ET
+BT 1 0 0 1 60.00 531.20 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Identity & Microsoft: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Active Directory, Group Policy, Microsoft 365 admin center, Entra ID, Intune; user/group/license) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 519.00 Tm (administration, password resets, account unlocks) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 506.80 Tm (-) Tj ET
+BT 1 0 0 1 60.00 506.80 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Networking: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (TCP/IP, DNS, DHCP, VPN; troubleshooting with ipconfig, ping, tracert, nslookup) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 494.60 Tm (-) Tj ET
+BT 1 0 0 1 60.00 494.60 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Cloud: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Google Cloud Operations, Compute Engine VM deployment, firewall rules, Cloud Logging, hybrid and multicloud) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 482.40 Tm (networking) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 470.20 Tm (-) Tj ET
+BT 1 0 0 1 60.00 470.20 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Automation: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (PowerShell and Bash for bulk user creation and system health checks) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 458.00 Tm (-) Tj ET
+BT 1 0 0 1 60.00 458.00 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Languages: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Spanish \(native\), English \(C1\)) Tj ET
+BT /F2 10.50 Tf 0.100 0.230 0.420 rg 1 0 0 1 46.00 437.80 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.90 w 0.100 0.230 0.420 RG 46.00 433.80 m 566.00 433.80 l S
+BT /F2 9.80 Tf 0.080 0.100 0.140 rg 1 0 0 1 46.00 420.80 Tm (IT Technician - ezCater \(Direct Contract\)) Tj ET
+BT /F3 8.80 Tf 0.320 0.360 0.420 rg 1 0 0 1 46.00 408.80 Tm (Remote | 06/2026 - Present) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 396.30 Tm (-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 396.30 Tm (Provide remote technical support for restaurant POS terminals, printers, and kitchen display screens, diagnosing and) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 384.10 Tm (resolving hardware, configuration, and connectivity issues.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 371.90 Tm (-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 371.90 Tm (Remotely restart restaurant servers to restore service, and reset VPN passwords for customer service agents \(access and) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 359.70 Tm (account support\).) Tj ET
+BT /F2 9.80 Tf 0.080 0.100 0.140 rg 1 0 0 1 46.00 343.50 Tm (Customer Support Agent \(Technical Support\) - Google Fiber, via Telus International) Tj ET
+BT /F3 8.80 Tf 0.320 0.360 0.420 rg 1 0 0 1 46.00 331.50 Tm (San Salvador, El Salvador | 01/2026 - 03/2026) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 319.00 Tm (-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 319.00 Tm (Troubleshot connectivity and service incidents for US customers by phone and chat \(modem/router, Wi-Fi, DNS, and IP) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 306.80 Tm (issues\), handling 60 to 80 contacts per day with a 94% first-contact resolution rate.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 294.60 Tm (-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 294.60 Tm (Logged and prioritized every case with accurate notes and escalated unresolved incidents to the next tier following) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 282.40 Tm (procedure.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 270.20 Tm (-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 270.20 Tm (Shared recurring fixes with teammates to keep resolution quality consistent during high-volume periods, measured) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 258.00 Tm (against standard BPO KPIs \(QA, CSAT, AHT\).) Tj ET
+BT /F2 9.80 Tf 0.080 0.100 0.140 rg 1 0 0 1 46.00 241.80 Tm (Sous Chef - The Greenbrier Hotel) Tj ET
+BT /F3 8.80 Tf 0.320 0.360 0.420 rg 1 0 0 1 46.00 229.80 Tm (West Virginia, USA | 06/2024 - 01/2026) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 217.30 Tm (-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 217.30 Tm (Led a team of about 10 at peak service in a high-end hotel kitchen, cooking for VIP banquets \(executives arriving by) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 205.10 Tm (helicopter with private security\), professional sports teams including the Houston Texans, and state government) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 192.90 Tm (officials.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 180.70 Tm (-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 180.70 Tm (Supported hospitality for the LIV Golf tournament at the resort and other high-profile events under strict quality and) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 168.50 Tm (safety protocols; trained and supervised 30 to 40 junior staff and coordinated across departments in an English-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 156.30 Tm (speaking environment.) Tj ET
+BT /F2 9.80 Tf 0.080 0.100 0.140 rg 1 0 0 1 46.00 140.10 Tm (Customer Service Representative - Chime Bank, via Teleperformance) Tj ET
+BT /F3 8.80 Tf 0.320 0.360 0.420 rg 1 0 0 1 46.00 128.10 Tm (San Salvador, El Salvador | 01/2024 - 06/2024) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 115.60 Tm (-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 115.60 Tm (Worked in the fraud department for a US financial services client: reviewed identity documents, investigated and) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 103.40 Tm (resolved identity-theft cases, and handled blocked-profile reviews using security verification questions.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 91.20 Tm (-) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 91.20 Tm (Managed and documented cases in Zendesk, recording each decision accurately while following strict security protocols) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 79.00 Tm (in a metrics-driven environment.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4179 >>
+stream
+BT /F2 10.50 Tf 0.100 0.230 0.420 rg 1 0 0 1 46.00 742.00 Tm (PRACTICAL LABS) Tj ET
+0.90 w 0.100 0.230 0.420 RG 46.00 738.00 m 566.00 738.00 l S
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 725.00 Tm (-) Tj ET
+BT 1 0 0 1 60.00 725.00 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Active Directory: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Built a domain with Windows Server and a Windows 11 client; configured users, groups, password) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 712.80 Tm (policy, and Group Policy.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 700.60 Tm (-) Tj ET
+BT 1 0 0 1 60.00 700.60 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Microsoft 365 & Entra ID: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Managed users and licenses, supported Outlook and Teams, enforced device management with) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 688.40 Tm (Intune and BitLocker.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 676.20 Tm (-) Tj ET
+BT 1 0 0 1 60.00 676.20 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Ticketing: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Logged, prioritized, resolved, and documented 20 to 30 practice tickets in ServiceNow and Jira Service) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 664.00 Tm (Management: reproduced faults, recorded evidence of what was tested, and closed with root cause.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 651.80 Tm (-) Tj ET
+BT 1 0 0 1 60.00 651.80 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Network Troubleshooting: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Diagnosed DNS, DHCP, IP, and gateway faults using command-line tools.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 639.60 Tm (-) Tj ET
+BT 1 0 0 1 60.00 639.60 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Linux Administration: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Users and permissions, services with systemctl, cron jobs, log inspection.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 627.40 Tm (-) Tj ET
+BT 1 0 0 1 60.00 627.40 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Automation: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (PowerShell and Bash scripts for bulk user creation and system health checks.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 615.20 Tm (-) Tj ET
+BT 1 0 0 1 60.00 615.20 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Google Cloud: ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Deployed VMs, configured firewall rules, and reviewed logs in Cloud Logging.) Tj ET
+BT /F2 10.50 Tf 0.100 0.230 0.420 rg 1 0 0 1 46.00 595.00 Tm (CERTIFICATIONS \(14 EARNED IN 2026\)) Tj ET
+0.90 w 0.100 0.230 0.420 RG 46.00 591.00 m 566.00 591.00 l S
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 578.00 Tm (-) Tj ET
+BT 1 0 0 1 60.00 578.00 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Cisco \(3\): ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Networking Devices and Initial Configuration \(Nov 2026\); Networking Basics \(Oct 2026\); Introduction to) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 565.80 Tm (Cybersecurity \(Oct 2026\).) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 553.60 Tm (-) Tj ET
+BT 1 0 0 1 60.00 553.60 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Google Cloud Skills Boost \(9, May 2026\): ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Scaling with Google Cloud Operations; Trust and Security with Google Cloud;) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 541.40 Tm (Networking in Google Cloud: Network Security; Hybrid and Multicloud; Cloud Computing Foundations; Digital) Tj ET
+BT /F1 9.00 Tf 0.150 0.170 0.210 rg 1 0 0 1 60.00 529.20 Tm (Transformation; Data Transformation; Artificial Intelligence; Modernize Infrastructure and Applications.) Tj ET
+BT /F2 9.00 Tf 0.100 0.230 0.420 rg 1 0 0 1 50.00 517.00 Tm (-) Tj ET
+BT 1 0 0 1 60.00 517.00 Tm /F2 9.00 Tf 0.100 0.120 0.160 rg (Platzi \(2\): ) Tj /F1 9.00 Tf 0.150 0.170 0.210 rg (Computer Networking Fundamentals; Google Cloud Platform Training.) Tj ET
+BT /F2 10.50 Tf 0.100 0.230 0.420 rg 1 0 0 1 46.00 496.80 Tm (EDUCATION) Tj ET
+0.90 w 0.100 0.230 0.420 RG 46.00 492.80 m 566.00 492.80 l S
+BT /F1 9.20 Tf 0.150 0.170 0.210 rg 1 0 0 1 46.00 479.80 Tm (High School Diploma - COD Dolores de Brito, El Salvador \(2016\)) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000106 00000 n 
+0000000208 00000 n 
+0000000313 00000 n 
+0000009348 00000 n 
+0000009494 00000 n 
+0000013725 00000 n 
+0000013871 00000 n 
+0000013934 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+13983
+%%EOF

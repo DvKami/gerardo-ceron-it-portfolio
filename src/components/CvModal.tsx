@@ -45,11 +45,11 @@ export function CvModal({ open, profile, onClose }: CvModalProps) {
           <div className="flex items-center gap-2">
             <a
               href={profile.cvPdfUrl}
-              download="Gerardo_Ceron_CV.pdf"
+              download="Gerardo_Ceron_IT_Support_CV.pdf"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-zinc-700 dark:text-zinc-200 border border-zinc-300 dark:border-zinc-700 hover:bg-zinc-100 dark:hover:bg-zinc-800 rounded-lg transition-colors"
             >
               <Download className="w-3.5 h-3.5" />
-              <span>Original PDF</span>
+              <span>Download PDF</span>
             </a>
             <button
               type="button"
@@ -118,7 +118,7 @@ export function CvModal({ open, profile, onClose }: CvModalProps) {
             <h4 className="text-xs font-semibold text-zinc-900 dark:text-zinc-100 mb-3">
               Professional Experience
             </h4>
-            <div className="space-y-3">
+            <div className="space-y-4">
               {EXPERIENCE_ITEMS.map((exp) => (
                 <div key={exp.id}>
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
@@ -126,12 +126,14 @@ export function CvModal({ open, profile, onClose }: CvModalProps) {
                       {exp.role} — {exp.organization}
                     </span>
                     <span className="text-xs font-mono text-zinc-500 dark:text-zinc-400 tabular-nums shrink-0">
-                      {exp.period}
+                      {exp.location} · {exp.period}
                     </span>
                   </div>
-                  <p className="mt-1 text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                    {exp.highlights[0]}
-                  </p>
+                  <ul className="mt-1.5 space-y-1 text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                    {exp.highlights.map((item, idx) => (
+                      <li key={idx}>• {item}</li>
+                    ))}
+                  </ul>
                 </div>
               ))}
             </div>

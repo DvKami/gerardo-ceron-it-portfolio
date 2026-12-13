@@ -173,7 +173,7 @@ export function ContactSection({
                 )}
                 <a
                   href={profile.cvPdfUrl}
-                  download="Gerardo_Ceron_CV.pdf"
+                  download="Gerardo_Ceron_IT_Support_CV.pdf"
                   className="inline-flex items-center gap-1.5 hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors"
                 >
                   <Download className="w-3.5 h-3.5" />

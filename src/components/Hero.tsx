@@ -63,7 +63,7 @@ export function Hero({ profile, onOpenCv }: HeroProps) {
 
                 <a
                   href={profile.cvPdfUrl}
-                  download="Gerardo_Ceron_CV.pdf"
+                  download="Gerardo_Ceron_IT_Support_CV.pdf"
                   className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white transition-colors duration-150 whitespace-nowrap shrink-0"
                 >
                   <Download className="w-4 h-4 text-zinc-500 dark:text-zinc-400" />

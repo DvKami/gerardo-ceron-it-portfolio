@@ -11,8 +11,8 @@ export function CredentialsSection() {
               03. Credentials &amp; Certifications
             </h2>
             <p className="mt-2 text-sm sm:text-base text-zinc-600 dark:text-zinc-400">
-              Twelve verified credentials earned in 2026 across Cisco Networking Academy and Google
-              Cloud Skills Boost, alongside active CCNA preparation.
+              Fourteen verified credentials earned in 2026 across Cisco Networking Academy, Google
+              Cloud Skills Boost, and Platzi, alongside active CCNA preparation.
             </p>
 
             <div className="mt-8 divide-y divide-zinc-200 dark:divide-zinc-800 border-t border-b border-zinc-200 dark:border-zinc-800">
@@ -89,7 +89,7 @@ export function CredentialsSection() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {EXPERIENCE_ITEMS.map((exp) => (
               <article
                 key={exp.id}

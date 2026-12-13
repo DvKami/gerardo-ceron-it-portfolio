@@ -89,68 +89,67 @@ export interface CapabilityGroup {
 
 export const DEFAULT_PROFILE: StudentProfile = {
   name: 'Gerardo Ceron',
-  role: 'Cybersecurity Student · IT Support L1/L2',
-  university: 'Cisco Networking & Google Cloud Security Track',
+  role: 'IT Support Specialist · Cloud & Infrastructure · Help Desk L1/L2',
+  university: 'Remote IT Technician at ezCater · Cisco CCNA Track',
   location: 'Sonsonate, El Salvador',
-  availability: 'Bilingual (Spanish / English C1) · Open to IT & Security roles',
+  availability: 'Bilingual (Spanish Native / English C1) · Remote IT & Security',
   headline:
-    'Building solid foundations in networking, identity administration, and defensive security.',
-  bio: 'IT support and aspiring cybersecurity specialist training continuously with structure: 12 credentials earned in 2026 alone (9 Google Cloud, 3 Cisco) alongside a year of hands-on lab practice across Active Directory, Microsoft 365/Entra ID, Linux, networking, and PowerShell/Bash automation.',
+    'Remote IT support, cloud infrastructure foundations, and defensive security.',
+  bio: 'IT Support Specialist currently working as a remote IT technician at ezCater, focused on incident management and cloud infrastructure support. Hands-on experience resolving tickets across Windows, Active Directory, Microsoft 365, Linux, and networking, backed by 14 certifications (9 Google Cloud, 3 Cisco, 2 Platzi) and 2+ years in high-pressure customer-facing environments.',
   email: 'gerardoceron0206@gmail.com',
   phone: '+503 7784-4470',
   githubUrl: 'https://github.com/DvKami',
   linkedinUrl: 'https://linkedin.com/',
-  portfolioUrl: 'https://gerardo-ceron-it-portfolio-jxqb.vercel.app/',
-  cvPdfUrl: '/assets/aistudio/Gerardo_Ceron_IT_Support_HelpDesk_canary_90bb78f4.pdf',
+  portfolioUrl: 'https://gerardo-ceron-it-portfolio-iq26.vercel.app/',
+  cvPdfUrl: '/assets/Gerardo_Ceron_IT_Support_CV.pdf',
   heroImage: '/src/assets/images/hero_security_lab_1797073038597.jpg',
 };
 
 export const HERO_METRICS = [
   {
-    value: '12',
+    value: '14',
     label: 'Credentials earned in 2026',
-    detail: '9 Google Cloud · 3 Cisco',
+    detail: '9 Google Cloud · 3 Cisco · 2 Platzi',
   },
   {
-    value: '07',
+    value: '05',
     label: 'Practical lab environments',
-    detail: 'AD, Entra ID, Linux, Cloud & CLI',
+    detail: 'AD, Cisco, Linux, Cloud & CLI',
+  },
+  {
+    value: '94%',
+    label: 'First-contact resolution',
+    detail: '60–80 contacts/day at Google Fiber',
   },
   {
     value: 'C1',
     label: 'Bilingual English level',
-    detail: 'US & international customer ops',
-  },
-  {
-    value: 'CCNA',
-    label: 'Active study roadmap',
-    detail: 'Networking, switching & security',
+    detail: 'US remote IT & fraud operations',
   },
 ];
 
 export const PROJECTS: SecurityProject[] = [
   {
     id: 'ad-entra-identity-lab',
-    title: 'Active Directory Domain, Group Policy & Entra ID Endpoint Lab',
+    title: 'Active Directory Domain, Group Policy, Entra ID & Ticketing Lab',
     category: 'Identity & Systems',
     year: '2026',
     featured: true,
     image: '/src/assets/images/project_siem_monitoring_1797073038749.jpg',
     summary:
-      'Hands-on identity and endpoint administration lab combining an on-premises Windows Server Active Directory domain with Microsoft 365, Entra ID (Azure AD), Intune, and BitLocker disk encryption.',
+      'Hands-on identity, endpoint, and ticketing lab combining an on-premises Windows Server Active Directory domain with Microsoft 365, Entra ID, Intune, BitLocker, and 20–30 documented practice tickets in ServiceNow and Jira Service Management.',
     scope:
-      'Virtual domain lab built with Windows Server, Windows 11 client workstations, Microsoft 365 admin center, and Intune device policies.',
+      'Virtual domain lab built with Windows Server, Windows 11 client workstations, Microsoft 365 admin center, Intune device policies, ServiceNow, and Jira Service Management.',
     methodology: [
-      'Provisioned Active Directory domain users, security groups, organizational units, password policies, and Group Policy Objects (GPO).',
-      'Configured Microsoft 365 and Entra ID user accounts, license assignments, password resets, and account unlocks.',
-      'Applied endpoint security baselines using Microsoft Intune and BitLocker drive encryption on Windows 10/11 clients.',
-      'Practiced ticket logging, SLA prioritization, and L2 escalation workflows across ServiceNow, Jira Service Management, and Zendesk.',
+      'Built an Active Directory domain with Windows Server and a Windows 11 client; configured users, groups, password policy, and Group Policy Objects (GPO).',
+      'Managed Microsoft 365 and Entra ID users and licenses, supported Outlook and Teams, and enforced device management with Intune and BitLocker.',
+      'Logged, prioritized, resolved, and documented 20 to 30 practice tickets in ServiceNow and Jira Service Management: reproduced faults, recorded tested evidence, and closed with root cause.',
     ],
     findings: [
       'Standardized role-based group memberships and repeatable onboarding procedures reducing manual configuration errors.',
-      'Verified BitLocker recovery key escrow and password policy enforcement across domain-joined workstations.',
+      'Verified BitLocker recovery key escrow, GPO application, and SLA-aligned L2 escalation notes.',
     ],
-    tools: ['Active Directory', 'Group Policy', 'Entra ID & Intune', 'BitLocker', 'ServiceNow / Jira'],
+    tools: ['Active Directory', 'Group Policy', 'Entra ID & Intune', 'BitLocker', 'ServiceNow', 'Jira Service Management'],
     codeSnippet: {
       label: 'PowerShell · Audit locked accounts & enforce GPO refresh',
       content: `# Check locked-out domain accounts and inspect recent password changes
@@ -159,7 +158,7 @@ Get-ADUser -Filter * -Properties PasswordLastSet, Enabled |
   Where-Object { $_.Enabled -eq $true } |
   Sort-Object PasswordLastSet`,
     },
-    repoUrl: 'https://github.com/',
+    repoUrl: 'https://github.com/DvKami?tab=repositories',
   },
   {
     id: 'cisco-networking-config',
@@ -180,7 +179,7 @@ Get-ADUser -Filter * -Properties PasswordLastSet, Enabled |
       'Built a repeatable Layer 1-to-Layer 4 troubleshooting checklist to isolate client vs. network-path faults.',
       'Hardened virtual terminal (VTY) lines by enforcing SSH over cleartext Telnet.',
     ],
-    tools: ['Cisco IOS', 'TCP/IP', 'DNS / DHCP / VPN', 'ping / tracert / nslookup'],
+    tools: ['Cisco IOS', 'TCP/IP', 'DNS / DHCP / VPN', 'ipconfig / ping / tracert / nslookup'],
     codeSnippet: {
       label: 'Cisco IOS · Initial management hardening & SSH baseline',
       content: `Switch(config)# hostname SW-LAB-01
@@ -191,7 +190,7 @@ Switch(config)# line vty 0 4
 Switch(config-line)# transport input ssh
 Switch(config-line)# login local`,
     },
-    repoUrl: 'https://github.com/',
+    repoUrl: 'https://github.com/DvKami?tab=repositories',
   },
   {
     id: 'linux-sysadmin-logs',
@@ -220,7 +219,7 @@ sudo systemctl status ssh --no-pager
 sudo journalctl -u ssh -n 25 --no-pager
 crontab -l`,
     },
-    repoUrl: 'https://github.com/',
+    repoUrl: 'https://github.com/DvKami?tab=repositories',
   },
   {
     id: 'gcp-security-logging',
@@ -250,7 +249,7 @@ Allowed protocol: tcp:22
 Priority:         1000
 Logging:          Enabled (Firewall Rules Logging)`,
     },
-    repoUrl: 'https://github.com/',
+    repoUrl: 'https://github.com/DvKami?tab=repositories',
   },
   {
     id: 'powershell-bash-automation',
@@ -280,7 +279,7 @@ df -h / | awk 'NR==2 {print "Disk Root Used:", $5}'
 free -h | awk '/Mem:/ {print "Memory Used:", $3 "/" $2}'
 ip -brief addr show`,
     },
-    repoUrl: 'https://github.com/',
+    repoUrl: 'https://github.com/DvKami?tab=repositories',
   },
 ];
 
@@ -317,7 +316,7 @@ export const STUDY_NOTES: StudyNote[] = [
       },
     ],
     remediation:
-      'Document exact command outputs inside the ServiceNow/Jira ticket before escalating to L2 Network Operations so engineers never repeat basic checks.',
+      'Document exact command outputs inside the ServiceNow/Jira Service Management ticket before escalating to L2 Network Operations so engineers never repeat basic checks.',
   },
   {
     id: 'note-cisco-initial-sec',
@@ -440,51 +439,62 @@ export const CREDENTIALS: CredentialItem[] = [
     period: 'May 2026',
     status: '9 Badges Earned',
     detail:
-      'Trust and Security with Google Cloud · Network Security · Hybrid & Multicloud Networking · Scaling with Cloud Operations · Cloud Computing Foundations · Infrastructure Modernization & AI.',
+      'Scaling with Google Cloud Operations · Trust and Security with Google Cloud · Network Security · Hybrid & Multicloud Networking · Cloud Computing Foundations · Digital & Data Transformation · Infrastructure Modernization & AI.',
   },
   {
     id: 'platzi-ccna',
-    title: 'Platzi Networking & Cloud + Active Cisco CCNA Track',
+    title: 'Platzi Networking & Cloud (2 Credentials) + Active CCNA Track',
     issuer: 'Platzi & Cisco',
     period: '2026 — Ongoing',
-    status: 'In Progress',
+    status: '2 Completed · CCNA In Progress',
     detail:
-      'Completed Computer Networking Fundamentals and GCP Training; currently advancing step-by-step toward full CCNA mastery.',
+      'Completed Computer Networking Fundamentals and Google Cloud Platform Training; currently advancing step-by-step toward full Cisco CCNA mastery.',
   },
 ];
 
 export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   {
+    id: 'ezcater',
+    role: 'IT Technician',
+    organization: 'ezCater (Direct Contract)',
+    location: 'Remote',
+    period: '06/2026 — Present',
+    highlights: [
+      'Provide remote technical support for restaurant POS terminals, printers, and kitchen display screens, diagnosing and resolving hardware, configuration, and connectivity issues.',
+      'Remotely restart restaurant servers to restore service, and reset VPN passwords for customer service agents (access and account support).',
+    ],
+  },
+  {
     id: 'google-fiber',
-    role: 'Customer Support Agent — Google Fiber',
+    role: 'Customer Support Agent (Technical Support) — Google Fiber',
     organization: 'Telus International',
     location: 'San Salvador, El Salvador',
     period: '01/2026 — 03/2026',
     highlights: [
-      'Diagnosed customer connectivity and service issues by phone and in writing, documenting every case accurately.',
-      'Escalated complex incidents per procedure when scope was exceeded and shared troubleshooting solutions with teammates.',
+      'Troubleshot connectivity and service incidents for US customers by phone and chat (modem/router, Wi-Fi, DNS, and IP issues), handling 60 to 80 contacts per day with a 94% first-contact resolution rate.',
+      'Logged and prioritized every case with accurate notes, escalated unresolved incidents per procedure, and shared recurring fixes under standard BPO KPIs (QA, CSAT, AHT).',
     ],
   },
   {
     id: 'greenbrier',
-    role: 'Sous Chef (Operations & Team Leadership)',
+    role: 'Sous Chef',
     organization: 'The Greenbrier Hotel',
     location: 'West Virginia, USA',
     period: '06/2024 — 01/2026',
     highlights: [
-      'Led operations during peak service, making fast, calm decisions under high pressure while enforcing strict safety protocols.',
-      'Trained and supervised junior staff and coordinated across teams in a 100% English-speaking professional environment.',
+      'Led a team of about 10 at peak service in a high-end hotel kitchen for VIP banquets (executives arriving by helicopter with private security), professional sports teams including the Houston Texans, and state government officials.',
+      'Supported hospitality for the LIV Golf tournament and high-profile events under strict quality and safety protocols; trained and supervised 30 to 40 junior staff in an English-speaking environment.',
     ],
   },
   {
     id: 'chime-bank',
-    role: 'Customer Service Representative — Chime Bank',
+    role: 'Customer Service Representative (Fraud Dept.) — Chime Bank',
     organization: 'Teleperformance',
     location: 'San Salvador, El Salvador',
     period: '01/2024 — 06/2024',
     highlights: [
-      'Handled financial services inquiries in a strict metrics-driven environment.',
-      'Applied mandatory identity verification and account security protocols on every customer interaction.',
+      'Worked in the fraud department for a US financial services client: reviewed identity documents, investigated and resolved identity-theft cases, and handled blocked-profile reviews using security verification questions.',
+      'Managed and documented cases in Zendesk, recording each decision accurately while following strict security protocols in a metrics-driven environment.',
     ],
   },
 ];
@@ -494,8 +504,8 @@ export const CAPABILITIES: CapabilityGroup[] = [
     id: 'identity-ms',
     area: 'Identity, Endpoints & OS',
     description:
-      'Administration of Windows 10/11 endpoints, Linux systems, and Microsoft enterprise identity tools.',
-    items: ['Active Directory & GPO', 'Microsoft 365 & Entra ID', 'Intune & BitLocker', 'Windows 10/11 Troubleshooting', 'Linux CLI & Permissions'],
+      'Windows 10/11 troubleshooting, remote support, Linux CLI, and Microsoft enterprise identity tools.',
+    items: ['Active Directory & GPO', 'Microsoft 365 & Entra ID', 'Intune & BitLocker', 'TeamViewer / AnyDesk', 'Linux CLI & systemctl'],
   },
   {
     id: 'networking-sec',
@@ -506,10 +516,10 @@ export const CAPABILITIES: CapabilityGroup[] = [
   },
   {
     id: 'ticketing-ops',
-    area: 'Ticketing, SLAs & Support Ops',
+    area: 'Incident & Ticket Management',
     description:
-      'Disciplined incident logging, prioritization, clear communication, and L2 escalation.',
-    items: ['ServiceNow', 'Jira Service Management', 'Zendesk', 'SLA & L2 Escalation', 'Knowledge Base Docs'],
+      'Disciplined triage, SLA tracking, root-cause documentation, and L2 escalation.',
+    items: ['ServiceNow', 'Jira Service Management', 'Zendesk', 'Triage & SLA Tracking', 'Knowledge Base Articles'],
   },
   {
     id: 'cloud-auto',
